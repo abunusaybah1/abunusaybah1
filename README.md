@@ -1,16 +1,42 @@
-## Hi there 👋
+# 👋 Hi, I'm Ismail Abdulmatiin
 
-<!--
-**abunusaybah1/abunusaybah1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer | LASU Computer Engineering Student | Builder of Almattech Academy
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📖 My Story
+
+I didn’t start with perfect tools or a perfect path.
+
+I started with curiosity — trying to understand how websites are built, how ideas become interfaces, and how code turns into real-world solutions.
+
+That curiosity grew into a skill… then a passion… and now a mission.
+
+Today, I’m not just learning frontend development — I’m building with it, teaching it through **Almattech Academy**, and using it to create meaningful projects.
+
+---
+
+## ⚙️ What I Do
+
+- Build responsive frontend applications (React, Next.js)
+- Teach frontend development from basics to advanced
+- Create learning-focused and Islamic educational tech content
+- Work on real-world projects like Qur’an revision apps
+
+---
+
+## 🎯 Focus
+
+- Clean UI, strong fundamentals, real-world projects
+- Growing as a frontend engineer and educator
+- Building tools that help people learn better
+
+---
+
+## 🚀 Current Mission
+
+To become a highly skilled frontend developer while building platforms that make learning simpler, structured, and impactful.
+
+---
+
+> “Start simple. Build consistently. Improve endlessly.”
