@@ -9,8 +9,10 @@ Frontend Developer (Reactjs, Nextjs, Typescript, Supabase, etc) | Electronic and
 - HTML, CSS, JavaScript (ES6+)
 - React.js
 - Next.js
-- Responsive UI development (Flexbox-first approach)
+- Typescript
+- Supabase
 - Git & GitHub
+- Responsive UI development
 
 ---
 
