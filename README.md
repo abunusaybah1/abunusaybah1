@@ -35,7 +35,6 @@ Frontend Developer (Reactjs, Nextjs, Typescript, Supabase, etc) | Electronic and
 ---
 
 ## Contact
-- Whatsapp: +2348164758649
 - Email: ayobamidolapo419@gmail.com
 - GitHub: github.com/abunusaybah1
 - Linkedin: https://www.linkedin.com/in/abdulmatiin-ismail-440aa7260
